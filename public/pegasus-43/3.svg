@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 85 206 170" width="824" height="680"><defs>
+<linearGradient id="u" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3d40"/><stop offset="1" stop-color="#121314"/></linearGradient>
+<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9dcdc"/></linearGradient>
+<pattern id="k" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#fff" opacity=".13"/></pattern>
+<clipPath id="c"><path id="up" d="M44 202C36 172 40 142 45 116C47 101 60 98 70 107C84 121 106 124 122 112C133 103 141 92 152 82L176 78C184 96 200 114 222 130C252 151 296 155 324 175C340 186 347 198 343 210C250 216 140 212 44 202Z"/></clipPath>
+<g id="shoe">
+<ellipse cx="196" cy="247" rx="160" ry="7" opacity=".2"/>
+<path d="M136 104C142 84 150 66 160 59C168 54 178 58 180 68L190 104Z" fill="#26282a"/>
+<path d="M160 59C168 54 178 58 180 68L182 76L153 80Z" fill="#fff"/>
+<use href="#up" fill="url(#u)"/>
+<g clip-path="url(#c)">
+<rect width="375" height="310" fill="url(#k)"/>
+<path d="M36 96C62 122 78 160 72 215H30Z" fill="#0b0b0c"/>
+<path d="M292 150C302 168 304 190 296 216H360V150Z" fill="#0b0b0c" opacity=".75"/>
+<path d="M150 84C166 106 190 130 214 146L228 134C206 118 188 98 178 78Z" fill="#0b0b0c"/>
+<path d="M45 116C47 101 60 98 70 107C84 121 106 124 122 112" fill="none" stroke="#77797c" stroke-width="5"/>
+</g>
+<g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M157 91L181 85M166 103L189 96M177 115L199 107M189 126L210 117M201 136L221 127"/></g>
+<path d="M92 160C82 178 90 194 112 192C146 187 192 164 236 142C192 158 144 172 118 175C98 177 90 171 92 160Z" fill="#fff"/>
+<path d="M36 194C29 214 33 238 56 241L262 243C300 243 336 236 353 214C357 207 352 201 343 202C304 214 262 211 222 207C160 201 92 201 36 194Z" fill="url(#m)"/>
+<path d="M40 218C120 226 230 232 340 220" fill="none" stroke="#b8bcbc" stroke-width="1.5"/>
+<path d="M39 229C44 238 50 241 58 241L262 243C296 243 326 237 344 224C330 240 304 249 262 249L60 247C48 246 41 239 39 229Z" fill="#161718"/>
+</g></defs><rect x="10" y="85" width="206" height="170" fill="#d2f832"/><use href="#shoe" y="0"/></svg>
