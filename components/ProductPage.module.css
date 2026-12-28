@@ -127,37 +127,61 @@
 }
 
 .size {
+  position: relative;
   width: 44px;
   height: 44px;
+}
+
+/* The real radio button, invisible but covering the whole 44 x 44 box */
+.size input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
   padding: 0 3px;
   border: 1px solid #c9c9c9;
   border-radius: 6px;
   background: #fff;
   color: #111;
-  font: inherit;
   font-size: 12px;
   font-stretch: 75%;
   font-weight: 600;
   line-height: 15px;
-  cursor: pointer;
-  touch-action: manipulation;
+  text-align: center;
 }
 
-.size.low {
+.face.low {
   border: 2px solid #e0142f;
   padding: 0 2px;
 }
 
-.size[aria-pressed="true"] {
+.size input:checked + .face {
   background: #111;
   color: #fff;
 }
 
-.size[aria-pressed="true"]:not(.low) {
+.size input:checked + .face:not(.low) {
   border-color: #111;
 }
 
-.size:disabled {
+.size input:disabled {
+  cursor: not-allowed;
+}
+
+.size input:disabled + .face {
   border-color: #d6d6d6;
   background:
     linear-gradient(
@@ -169,7 +193,6 @@
     ),
     #ededed;
   color: #8a8a8a;
-  cursor: not-allowed;
 }
 
 .add {
@@ -190,7 +213,7 @@
   background: #3a3a3a;
 }
 
-.size:focus-visible,
+.size input:focus-visible + .face,
 .add:focus-visible {
   outline: 3px solid #2b59ff;
   outline-offset: 2px;

@@ -42,7 +42,7 @@ export default function ProductPage() {
         <div className={styles.info}>
           <div className={styles.row}>
             <h1>{product.product_name}</h1>
-            <p className={styles.price}>{price}</p>
+            <p className={styles.price} data-testid="price">{price}</p>
           </div>
           <p className={styles.colorway}>{product.colorway}</p>
         </div>

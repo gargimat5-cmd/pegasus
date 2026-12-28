@@ -27,12 +27,13 @@ export default function PhotoStrip() {
           setCurrent(Math.round(scrollLeft / clientWidth) + 1);
         }}
       >
-        {photos.map((photo) => (
+        {photos.map((photo, index) => (
           <div key={photo.src} className={styles.photo} style={{ background: photo.background }}>
             <Image
               src={photo.src}
               alt={photo.alt}
               fill
+              data-testid={index === 0 ? "main-photo" : undefined}
               loading="eager"
               sizes="(min-width: 700px) 34vw, 100vw"
               style={{ objectFit: photo.fit }}
