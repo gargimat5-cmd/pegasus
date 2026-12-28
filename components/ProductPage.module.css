@@ -89,6 +89,13 @@
   line-height: 1.1;
 }
 
+/* Exactly one line tall (matches line-height), so a font swap can't resize it */
+.price {
+  flex: none;
+  height: 1.1em;
+  white-space: nowrap;
+}
+
 .info .colorway {
   margin-top: 5px;
   color: #5c5c5c;
